@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GYMASTICA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <!-- CABECERA -->
+    <header>
+        <div class="contenedor header-flex">
+            <a href="#" class="logo">GYMASTICA</a>
+            <nav class="navegacion">
+                <a href="#clases">Clases</a>
+                <a href="#horario">Horario</a>
+                <a href="#cuotas">Cuotas</a>
+            </nav>
+            <a href="#cuaderno" class="btn-socios">Zona socios</a>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="contenedor hero-grid">
+            <div class="hero-texto">
+                <span class="etiqueta">Club de entrenamiento</span>
+                <h1>SUDA.<br />APUNTA.<br />REPITE.</h1>
+                <p>Clases cortas, grupos pequeños y un cuaderno digital donde queda cada marca que bates.</p>
+                <a href="#cuotas" class="btn-negro">Quiero probar gratis</a>
+            </div>
+            <div class="hero-imagen">
+                <div class="caja-mancuerna" aria-label="Ilustración de mancuerna">
+                    <div class="circulo-mancuerna">
+                        <div class="mancuerna">
+                            <span class="disco-lila"></span>
+                            <span class="disco-negro"></span>
+                            <span class="barra-amarilla"></span>
+                            <span class="disco-negro"></span>
+                            <span class="disco-lila"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="banda-tipos">
+        <div class="contenedor banda-flex">
+            <span>FUERZA</span>
+            <span class="mas">+</span>
+            <span>CARDIO</span>
+            <span class="mas">+</span>
+            <span>MOVILIDAD</span>
+            <span class="mas">+</span>
+            <span>CONSTANCIA</span>
+        </div>
+    </section>
+    <section id="clases" class="seccion">
+        <div class="contenedor">
+            <h2>ELIGE TU CLASE</h2>
+            <div class="grid-clases">
+                <article class="tarjeta-clase bg-amarillo">
+                    <span class="numero">01</span>
+                    <div>
+                        <h3>FUERZA</h3>
+                        <p class="desc">Barra, mancuernas y técnica corregida serie a serie.</p>
+                        <p class="duracion">50 min · Todos los niveles</p>
+                    </div>
+                </article>
+                <article class="tarjeta-clase bg-coral">
+                    <span class="numero">02</span>
+                    <div>
+                        <h3>CARDIO</h3>
+                        <p class="desc">Intervalos de remo, bici y comba al ritmo de la sala.</p>
+                        <p class="duracion">40 min · Nivel medio</p>
+                    </div>
+                </article>
+                <article class="tarjeta-clase bg-lila">
+                    <span class="numero">03</span>
+                    <div>
+                        <h3>MOVILIDAD</h3>
+                        <p class="desc">Cadera, espalda y hombros para moverte sin quejas.</p>
+                        <p class="duracion">30 min · Todos los niveles</p>
+                    </div>
+                </article>
+                <article class="tarjeta-clase bg-blanco">
+                    <span class="numero">04</span>
+                    <div>
+                        <h3>EQUIPO</h3>
+                        <p class="desc">Circuitos por parejas. Nadie se queda atrás.</p>
+                        <p class="duracion">45 min · Todos los niveles</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="horario" class="seccion">
+        <div class="contenedor">
+            <h2>HORARIO SEMANAL</h2>
+            <div class="tabla-envoltorio">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="tablaDias">Hora</th>
+                            <th class="tablaDias">Lunes</th>
+                            <th class="tablaDias">Martes</th>
+                            <th class="tablaDias">Jueves</th>
+                            <th class="tablaDias">Sábado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>07:00</td>
+                            <td class="tabla-Fuerza">Fuerza</td>
+                            <td class="tablaCardio">Cardio</td>
+                            <td class="tabla-Fuerza">Fuerza</td>
+                            <td class="tablaEquipo">Equipo</td>
+                        </tr>
+                        <tr>
+                            <td>10:00</td>
+                            <td class="tablaMovilidad">Movilidad</td>
+                            <td class="tabla-Fuerza">Fuerza</td>
+                            <td class="tablaCardio">Cardio</td>
+                            <td class="tabla-Fuerza">Fuerza</td>
+                        </tr>
+                        <tr>
+                            <td>18:00</td>
+                            <td class="tablaCardio">Cardio</td>
+                            <td class="tablaEquipo">Equipo</td>
+                            <td class="tablaMovilidad">Movilidad</td>
+                            <td class="tablaCardio">Cardio</td>
+                        </tr>
+                        <tr>
+                            <td>20:00</td>
+                            <td class="tabla-Fuerza">Fuerza</td>
+                            <td class="tablaMovilidad">Movilidad</td>
+                            <td class="tablaEquipo">Equipo</td>
+                            <td class="tablaMovilidad">Movilidad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <section id="cuotas" class="seccion">
+        <div class="contenedor">
+            <h2>CUOTAS CLARAS</h2>
+            <div class="grid-cuotas">
+                <article class="tarjeta-cuota bg-blanco">
+                    <h3>SUELTO</h3>
+                    <div class="precio-bloque">
+                        <span class="precio">9 €</span>
+                        <span class="periodo">por clase</span>
+                    </div>
+                    <ul>
+                        <li>1 clase a elegir</li>
+                        <li>Vestuario y duchas</li>
+                        <li>Sin permanencia</li>
+                    </ul>
+                    <a href="#cuaderno" class="btn-cuota bg-blanco">Quiero probar gratis</a>
+                </article>
+                <article class="tarjeta-cuota bg-amarillo">
+                    <h3>CONSTANTE</h3>
+                    <div class="precio-bloque">
+                        <span class="precio">39 €</span>
+                        <span class="periodo">al mes</span>
+                    </div>
+                    <ul>
+                        <li>8 clases al mes</li>
+                        <li>Cuaderno digital</li>
+                        <li>Reserva desde el móvil</li>
+                    </ul>
+                    <a href="#cuaderno" class="btn-cuota btn-negro-ancho">Quiero probar gratis</a>
+                </article>
+                <article class="tarjeta-cuota bg-blanco">
+                    <h3>SIN LÍMITE</h3>
+                    <div class="precio-bloque">
+                        <span class="precio">55 €</span>
+                        <span class="periodo">al mes</span>
+                    </div>
+                    <ul>
+                        <li>Clases ilimitadas</li>
+                        <li>Cuaderno digital</li>
+                        <li>Revisión mensual</li>
+                    </ul>
+                    <a href="#cuaderno" class="btn-cuota bg-blanco">Quiero probar gratis</a>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="cuaderno" class="seccion-cuaderno">
+        <div class="contenedor cuaderno-grid">
+            <div class="cuaderno-info">
+                <h2>TU CUADERNO DE<br />MARCAS</h2>
+                <p>Entra para ver tus clases, tus pesos y tu racha. Si aún no eres socio, empieza con una clase de
+                    prueba.</p>
+            </div>
+            <form class="form-cuaderno">
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" placeholder="tucorreo@ejemplo.com" required />
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" placeholder="Minimo 8 caracteres" required />
+                <button type="submit">Entrar</button>
+                <a href="#cuotas">Quiero probar gratis</a>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="contenedor footer-flex">
+            <span class="logo-footer">GYMASTICA</span>
+            <p>Contenido ficticio creado para un ejercicio de maquetación.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

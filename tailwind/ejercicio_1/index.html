@@ -1,187 +1,202 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Gymastica</title>
     <link rel="stylesheet" href="../src/output.css">
 </head>
-<body>
-    <header>
-        <div class="flex justify-around pt-5 pb-5 items-center border-b-2 border-b-gray-200">
-            <div>
-                <p class="font-bold">📶 gymastica</p>
-            </div>
-            <div>
-                <nav class="text-gray-400">
-                    <a href="" class="ml-4">Método</a>
-                    <a href="" class="ml-4">Tu espacio</a>
-                    <a href="" class="ml-4">Opiniones</a>
-                    <a href="" class="ml-4">Primera clase</a>
-                </nav>
-            </div>
-            <div class="flex gap-2 items-center">
-                <a class="font-bold">🔒 Acceder</a>
-                <a class="bg-blue-700 text-white font-bold p-2 rounded-xl">Reserva tu clase gratis →</a>
+
+<body class="bg-stone-100 text-gray-900 dark:bg-gray-950 dark:text-white">
+    <header class="border-b border-gray-300 dark:border-gray-800 p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <p class="font-bold text-lg">📶 gymastica</p>
+            <nav class="hidden md:flex gap-5">
+                <a href="#metodo">Método</a>
+                <a href="#espacio">Tu espacio</a>
+                <a href="#opiniones">Opiniones</a>
+                <a href="#primera-clase">Primera clase</a>
+            </nav>
+            <div class="flex gap-2">
+                <button id="theme-toggle" class="border rounded-lg px-3 py-2">🌙 / ☀️</button>
+                <a href="#reserva" class="bg-blue-700 text-white p-2 rounded-lg">Reserva gratis</a>
             </div>
         </div>
     </header>
-    <section>
-        <div class="flex justify-around gap-5 p-10 border-b-2 border-b-gray-200">
-            <div>
-                <p class="text-xs text-blue-700">GIMNASIO EN [TU CIUDAD] + GRUPOS REDUCIDOS</p>
-                <h1 class="font-bold text-7xl pt-4">Entrena con método. Mide cada avance</h1>
-                <p class="text-gray-400 pt-4 pb-9">Fuerza, resistencia y movilidad guiadas por entrenadores, con un espacio privado donde ves lo que haces y cuánto progresas.</p>
-                <a href="" class="bg-blue-700 text-white font-bold p-4 rounded-xl">Reserva tu clase gratis →</a>
-                <p class="text-xs text-gray-400 pt-4">50 minutos con entrenador + Sin tarjeta + Cancela cuando quieras</p>
-            </div>
-            <div class="w-full">
-                <img src="img/pesa.jpeg" alt="" class="w-full h-auto rounded-xl object-cover">
-            </div>
-        </div>
-    </section>
-    <section>
-        <div class="flex justify-center border-b-2 border-b-gray-200">
-            <div class="flex-row items-center justify-start gap-4 p-2">
-                <div>
-                    <img src="img/estrella.png" alt="" class="w-7 h-7 object-contain shrink-0">
-                </div>
-                <div>
-                    <h2 class="font-bold text-2xl">[0,0] / 5</h2>
-                    <p class="text-gray-400 text-xs">Valoración media en [fuente de reseñas]</p>
-                </div>
-            </div>
-            <div class="flex-row items-center justify-start gap-4 p-2">
-                <div>
-                    <img src="img/personas.png" alt="" class="w-7 h-7 object-contain shrink-0">
-                </div>
-                <div>
-                    <h2 class="font-bold text-2xl">[000]</h2>
-                    <p class="text-gray-400 text-xs">Personas entrenando cada semana</p>
-                </div>
-            </div>
-            <div class="flex-row items-center justify-start gap-4 p-2">
-                <div>
-                    <img src="img/calendario.png" alt="" class="w-7 h-7 object-contain shrink-0">
-                </div>
-                <div>
-                    <h2 class="font-bold text-2xl">[00]</h2>
-                    <p class="text-gray-400 text-xs">Clases semanales en horario de mañana y tarde</p>
-                </div>
-            </div>
-            <div class="flex-row items-center justify-start gap-4 p-2">
-                <div>
-                    <img src="img/ubicacion.png" alt="" class="w-7 h-7 object-contain shrink-0">
-                </div>
-                <div>
-                    <h2 class="font-bold text-2xl">[0]</h2>
-                    <p class="text-gray-400 text-xs">Años en el barrio</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section>
+
+    <section class="max-w-6xl mx-auto p-6 py-16 grid md:grid-cols-2 gap-8 items-center">
         <div>
-            <p class="text-xs text-blue-700">EL MÉTODO</p>
-            <h3 class="font-bold text-7xl pt-4">Tres pilares. Un plan que puedes seguir.</h3>
-            <div class="flex justify-center pt-10 gap-8">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-10 max-w-6xl mx-auto px-4">
-                    <div class="flex flex-col max-w-xs mx-auto w-full">
-                        <img src="img/pesas.jpeg" alt="Entrenamiento de fuerza con pesas" class="w-full h-60 object-cover rounded-xl">
-                        <div class="flex items-baseline gap-1.5 mt-4">
-                            <span class="text-blue-700 font-semibold">01</span>
-                            <h3 class="font-bold text-gray-900">Fuerza</h3>
-                        </div>
-                        <p class="text-gray-500 border-b-2 border-gray-200 text-xs leading-relaxed py-3 flex-grow">
-                            Sentadilla, empuje y tracción con cargas que suben contigo. Tu entrenador corrige la técnica en cada serie.
-                        </p>
-                        <p class="font-bold text-xs text-gray-900 pt-3">
-                            Progresión por bloques de 6 semanas
-                        </p>
-                    </div>
-                    <div class="flex flex-col max-w-xs mx-auto w-full">
-                        <img src="img/cronometro.jpeg" alt="Cronómetro para intervalos de resistencia"
-                            class="w-full h-60 object-cover rounded-xl">
-                        <div class="flex items-baseline gap-1.5 mt-4">
-                            <span class="text-blue-700 font-semibold">02</span>
-                            <h3 class="font-bold text-gray-900">Resistencia</h3>
-                        </div>
-                        <p class="text-gray-500 border-b-2 border-gray-200 text-xs leading-relaxed py-3 flex-grow">
-                            Intervalos cortos en remo, bici y carrera. Trabajas al ritmo que marca tu nivel, no el del de al lado.
-                        </p>
-                        <p class="font-bold text-xs text-gray-900 pt-3">
-                            Esfuerzo ajustado a cada persona
-                        </p>
-                    </div>
-                    <div class="flex flex-col max-w-xs mx-auto w-full">
-                        <img src="img/anillas.jpeg" alt="Trabajo de movilidad en anillas" class="w-full h-60 object-cover rounded-xl">
-                        <div class="flex items-baseline gap-1.5 mt-4">
-                            <span class="text-blue-700 font-semibold">03</span>
-                            <h3 class="font-bold text-gray-900">Movilidad</h3>
-                        </div>
-                        <p class="text-gray-500 border-b-2 border-gray-200 text-xs leading-relaxed py-3 flex-grow">
-                            Caderas, hombros y espalda para moverte sin molestias y entrenar más semanas seguidas.
-                        </p>
-                        <p class="font-bold text-xs text-gray-900 pt-3">
-                            15 minutos incluidos en cada sesión
-                        </p>
-                    </div>
-                </div>
+            <p class="text-blue-700 font-bold">GIMNASIO EN [TU CIUDAD]</p>
+            <h1 class="text-4xl md:text-5xl font-bold mt-3">Entrena con método. Mide cada avance.</h1>
+            <p class="mt-4 text-gray-600 dark:text-gray-400">Fuerza, resistencia y movilidad con entrenadores que te
+                ayudan a mejorar.</p>
+            <a href="#reserva" class="inline-block bg-blue-700 text-white p-3 rounded-lg mt-6">Reserva tu clase
+                gratis</a>
+            <p class="text-sm mt-4">50 minutos con entrenador · Sin tarjeta</p>
+        </div>
+        <img src="img/pesa.jpeg" alt="Gymastica" class="w-full rounded-xl">
+    </section>
+
+    <section class="border-y border-gray-300 dark:border-gray-800 p-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div>
+                <p class="text-2xl font-bold">[0,0] / 5</p>
+                <p class="text-sm">Valoración media</p>
+            </div>
+            <div>
+                <p class="text-2xl font-bold">[000]</p>
+                <p class="text-sm">Personas entrenando</p>
+            </div>
+            <div>
+                <p class="text-2xl font-bold">[00]</p>
+                <p class="text-sm">Clases semanales</p>
+            </div>
+            <div>
+                <p class="text-2xl font-bold">[0]</p>
+                <p class="text-sm">Años en el barrio</p>
+            </div>
         </div>
     </section>
-    <section class="max-w-6xl mx-auto px-6 py-16">
-        <div class="flex flex-col items-center gap-12">
-            <div class="w-full lg:w-[46%]">
-                <p class="text-xs font-bold tracking-widest text-blue-600 uppercase">TU ESPACIO PRIVADO</p>
-                <h3 class="text-4xl lg:text-5xl font-bold tracking-tight text-gray-900 leading-[1.08] mt-2">
-                    Lo que entrenas, queda anotado.
-                </h3>
-                <p class="text-gray-500 text-base leading-relaxed mt-4 mb-8">
-                    Al hacerte socio activas tu cuenta. Entras con tu correo y contraseña, y solo tú y tu entrenador veis
-                    tus datos.
-                </p>
-                <div class="divide-y divide-gray-200 border-t border-b border-gray-200">
-                    <div class="flex items-center gap-4 py-4">
-                        <div class="bg-gray-100 p-3 rounded-xl shrink-0">
-                            <img src="img/portapapeles.png" alt="" class="w-6 h-6 object-contain">
-                        </div>
-                        <div>
-                            <p class="text-base font-bold text-gray-900">Cada sesión, registrada</p>
-                            <p class="text-sm text-gray-500">Asistencia, cargas y tiempo activo en un solo sitio.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-center gap-4 py-4">
-                        <div class="bg-gray-100 p-3 rounded-xl shrink-0">
-                            <img src="img/subir.png" alt="" class="w-6 h-6 object-contain">
-                        </div>
-                        <div>
-                            <p class="text-base font-bold text-gray-900">Tu progreso, de un vistazo</p>
-                            <p class="text-sm text-gray-500">Compara semanas y ve qué marcas has mejorado.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-center gap-4 py-4">
-                        <div class="bg-gray-100 p-3 rounded-xl shrink-0">
-                            <img src="img/calendario.png" alt="" class="w-6 h-6 object-contain">
-                        </div>
-                        <div>
-                            <p class="text-base font-bold text-gray-900">Reservas sin llamadas</p>
-                            <p class="text-sm text-gray-500">Elige hora, cambia o cancela desde el móvil.</p>
-                        </div>
-                    </div>
-                </div>
-                <a href="#"
-                    class="inline-flex items-center gap-2 mt-8 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-5 py-3.5 rounded-xl transition-colors">
-                    Reserva tu clase gratis →
-                </a>
+
+    <section id="metodo" class="max-w-6xl mx-auto p-6 py-16">
+        <p class="text-blue-700 font-bold">EL MÉTODO</p>
+        <h2 class="text-3xl font-bold mt-2">Tres pilares. Un plan que puedes seguir.</h2>
+        <div class="grid md:grid-cols-3 gap-8 mt-8">
+            <div>
+                <img src="img/pesas.jpeg" alt="Fuerza" class="w-full h-60 object-cover rounded-xl">
+                <h3 class="font-bold mt-3">01 Fuerza</h3>
+                <p class="text-sm mt-2">Mejora tu fuerza con ejercicios y pesos adaptados a tu nivel.</p>
+                <p class="font-bold text-sm mt-3">Progresión de 6 semanas</p>
             </div>
-            <div class="w-full lg:w-[54%]">
-                <img src="img/semana.jpeg" alt="" class="w-full h-auto rounded-3xl object-cover">
+            <div>
+                <img src="img/cronometro.jpeg" alt="Resistencia" class="w-full h-60 object-cover rounded-xl">
+                <h3 class="font-bold mt-3">02 Resistencia</h3>
+                <p class="text-sm mt-2">Ejercicios de remo, bicicleta y carrera para mejorar tu resistencia.</p>
+                <p class="font-bold text-sm mt-3">Adaptado a cada persona</p>
             </div>
-    
+            <div>
+                <img src="img/anillas.jpeg" alt="Movilidad" class="w-full h-60 object-cover rounded-xl">
+                <h3 class="font-bold mt-3">03 Movilidad</h3>
+                <p class="text-sm mt-2">Ejercicios para mejorar el movimiento de tu cuerpo.</p>
+                <p class="font-bold text-sm mt-3">15 minutos por sesión</p>
+            </div>
         </div>
     </section>
-    
-    
-    
+
+    <section id="espacio" class="max-w-6xl mx-auto p-6 py-16 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+            <p class="text-blue-700 font-bold">TU ESPACIO PRIVADO</p>
+            <h2 class="text-3xl font-bold mt-2">Lo que entrenas, queda anotado.</h2>
+            <p class="mt-4 text-gray-600 dark:text-gray-400">Tendrás una cuenta personal para consultar tus
+                entrenamientos y tus resultados.</p>
+            <div class="border-y border-gray-300 dark:border-gray-800 mt-6">
+                <div class="py-4">
+                    <h3 class="font-bold">Cada sesión, registrada</h3>
+                    <p class="text-sm">Consulta tus entrenamientos y ejercicios.</p>
+                </div>
+                <div class="border-t border-gray-300 dark:border-gray-800 py-4">
+                    <h3 class="font-bold">Tu progreso</h3>
+                    <p class="text-sm">Comprueba cómo vas mejorando.</p>
+                </div>
+                <div class="border-t border-gray-300 dark:border-gray-800 py-4">
+                    <h3 class="font-bold">Reservas fáciles</h3>
+                    <p class="text-sm">Reserva o cancela desde el móvil.</p>
+                </div>
+            </div>
+            <a href="#reserva" class="inline-block bg-blue-700 text-white p-3 rounded-lg mt-6">Reserva tu clase
+                gratis</a>
+        </div>
+        <img src="img/semana.jpeg" alt="Tu semana" class="w-full rounded-xl">
+    </section>
+
+    <section id="opiniones" class="bg-stone-200 dark:bg-gray-900 p-6 py-16">
+        <div class="max-w-6xl mx-auto">
+            <p class="text-blue-700 font-bold">OPINIONES DE SOCIOS</p>
+            <h2 class="text-3xl font-bold mt-2">Gente que ya no entrena a ciegas.</h2>
+            <div class="grid md:grid-cols-3 gap-6 mt-8">
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl">
+                    <p class="font-bold">«[Opinión sobre empezar desde cero]»</p>
+                    <p class="mt-4">[Nombre y apellido]</p>
+                    <p class="text-sm text-gray-500">Socio desde [mes y año]</p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl">
+                    <p class="font-bold">«[Opinión sobre los entrenadores]»</p>
+                    <p class="mt-4">[Nombre y apellido]</p>
+                    <p class="text-sm text-gray-500">Socio desde [mes y año]</p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl">
+                    <p class="font-bold">«[Opinión sobre el progreso]»</p>
+                    <p class="mt-4">[Nombre y apellido]</p>
+                    <p class="text-sm text-gray-500">Socio desde [mes y año]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="primera-clase" class="max-w-6xl mx-auto p-6 py-16">
+        <h2 class="text-3xl font-bold">Así es tu primera clase</h2>
+        <div class="grid md:grid-cols-3 gap-8 mt-8">
+            <div class="border-t border-gray-400 pt-5">
+                <p class="text-blue-700 font-bold">ANTES</p>
+                <h3 class="font-bold mt-2">Eliges día y hora</h3>
+                <p class="text-sm mt-2">Reserva tu clase y trae ropa cómoda, toalla y agua.</p>
+            </div>
+            <div class="border-t border-gray-400 pt-5">
+                <p class="text-blue-700 font-bold">DURANTE</p>
+                <h3 class="font-bold mt-2">Entrenas acompañado</h3>
+                <p class="text-sm mt-2">Un entrenador te ayuda y adapta los ejercicios a tu nivel.</p>
+            </div>
+            <div class="border-t border-gray-400 pt-5">
+                <p class="text-blue-700 font-bold">DESPUÉS</p>
+                <h3 class="font-bold mt-2">Decides con calma</h3>
+                <p class="text-sm mt-2">Te explicamos los planes y las cuotas desde [00] € al mes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reserva" class="bg-blue-700 p-6 py-16">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+            <div class="text-white">
+                <h2 class="text-3xl font-bold">Tu primera clase corre de nuestra cuenta.</h2>
+                <p class="mt-3">Ven, prueba y decide. Si no es para ti, no pasa nada.</p>
+            </div>
+            <form class="bg-white dark:bg-gray-900 p-6 rounded-xl">
+                <label for="nombre" class="font-bold text-sm">Nombre</label>
+                <input type="text" id="nombre" placeholder="Tu nombre"
+                    class="w-full border p-3 rounded-lg mt-2 mb-4 text-black">
+                <label for="email" class="font-bold text-sm">Correo electrónico</label>
+                <input type="email" id="email" placeholder="Tu correo"
+                    class="w-full border p-3 rounded-lg mt-2 mb-4 text-black">
+                <button type="submit" class="w-full bg-blue-700 text-white p-3 rounded-lg">Reserva tu clase
+                    gratis</button>
+                <p class="text-xs text-gray-500 mt-3">Usaremos tus datos para gestionar la reserva.</p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="border-t border-gray-300 dark:border-gray-800 p-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-4">
+            <div>
+                <p class="font-bold">📶 gymastica</p>
+                <p class="text-sm mt-2">📍 [Calle y número], [ciudad]</p>
+                <p class="text-sm">🕛 [Horario de apertura]</p>
+            </div>
+            <div class="flex gap-4 text-sm">
+                <a href="#">Aviso legal</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Cookies</a>
+                <a href="#">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let boton = document.getElementById("theme-toggle");
+        boton.addEventListener("click", function () {
+            document.body.classList.toggle("dark");
+        });
+    </script>
 </body>
+
 </html>
